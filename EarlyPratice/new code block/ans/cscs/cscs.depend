@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1705044651 source:d:\c++\new code block\ans\cscs\main.cpp
+	<bits/stdc++.h>
+
+1704889190 source:d:\c++\new code block\ans\cscs\cscs1.cpp
+	<iostream>
+	<queue>
+	<vector>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1704913862 source:d:\c++\new code block\ans\abc\main.cpp
+	<iostream>
+	<bits/stdc++.h>
+
